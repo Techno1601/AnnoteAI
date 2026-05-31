@@ -1,0 +1,25 @@
+{
+  "name": "annoteai-website",
+  "version": "1.0.0",
+  "description": "AnnoteAI - Image annotation service website",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["annotation", "ai", "labeling"],
+  "author": "AnnoteAI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "nodemailer": "^6.9.1",
+    "express-validator": "^7.0.0",
+    "helmet": "^7.0.0",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
